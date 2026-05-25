@@ -1,0 +1,35 @@
+com.pixielook.facefocus.app-cardview-1.0.0-0 C:\Users\pc\.gradle\caches\transforms-3\04982dfa78b345590af07a01319f4e04\transformed\cardview-1.0.0\res
+com.pixielook.facefocus.app-core-1.9.0-1 C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\res
+com.pixielook.facefocus.app-jetified-core-ktx-1.9.0-2 C:\Users\pc\.gradle\caches\transforms-3\113bb9539d87fc3bedb001cef1bd98f7\transformed\jetified-core-ktx-1.9.0\res
+com.pixielook.facefocus.app-material-1.9.0-3 C:\Users\pc\.gradle\caches\transforms-3\2599056ea79509e6de5af09916640d19\transformed\material-1.9.0\res
+com.pixielook.facefocus.app-appcompat-1.6.1-4 C:\Users\pc\.gradle\caches\transforms-3\27f944d5dd141e8c451c2518b7151c40\transformed\appcompat-1.6.1\res
+com.pixielook.facefocus.app-jetified-appcompat-resources-1.6.1-5 C:\Users\pc\.gradle\caches\transforms-3\3c7d53b138251e52520fa678390d14d3\transformed\jetified-appcompat-resources-1.6.1\res
+com.pixielook.facefocus.app-transition-1.2.0-6 C:\Users\pc\.gradle\caches\transforms-3\5862a699a5a5e69d26ba1ea3c76fc3c9\transformed\transition-1.2.0\res
+com.pixielook.facefocus.app-jetified-emoji2-1.2.0-7 C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\res
+com.pixielook.facefocus.app-jetified-savedstate-1.2.0-8 C:\Users\pc\.gradle\caches\transforms-3\6558dd27f0e2ba62fe0bc8e2d39a77ea\transformed\jetified-savedstate-1.2.0\res
+com.pixielook.facefocus.app-jetified-activity-1.6.0-9 C:\Users\pc\.gradle\caches\transforms-3\7545720c9974f82a9ddd8110cef0a486\transformed\jetified-activity-1.6.0\res
+com.pixielook.facefocus.app-lifecycle-livedata-core-2.5.1-10 C:\Users\pc\.gradle\caches\transforms-3\75b408fea13d0dcc08e4f7a1f9ac7e0a\transformed\lifecycle-livedata-core-2.5.1\res
+com.pixielook.facefocus.app-jetified-lifecycle-viewmodel-savedstate-2.5.1-11 C:\Users\pc\.gradle\caches\transforms-3\7bf20e95888277249463dff1a5df0222\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\res
+com.pixielook.facefocus.app-constraintlayout-2.1.4-12 C:\Users\pc\.gradle\caches\transforms-3\81714bd2dd5292f053a8568928165e0b\transformed\constraintlayout-2.1.4\res
+com.pixielook.facefocus.app-jetified-lifecycle-process-2.4.1-13 C:\Users\pc\.gradle\caches\transforms-3\8f0daf5ec35b9913989e33b1efc5d043\transformed\jetified-lifecycle-process-2.4.1\res
+com.pixielook.facefocus.app-jetified-annotation-experimental-1.3.0-14 C:\Users\pc\.gradle\caches\transforms-3\92a3569edc4ae9c3a29a51ed4ec4f244\transformed\jetified-annotation-experimental-1.3.0\res
+com.pixielook.facefocus.app-jetified-camera-view-1.2.2-15 C:\Users\pc\.gradle\caches\transforms-3\97f7792bd44e65fcb5967a9749dca294\transformed\jetified-camera-view-1.2.2\res
+com.pixielook.facefocus.app-jetified-camera-core-1.2.2-16 C:\Users\pc\.gradle\caches\transforms-3\a44f9fe3b669ebddcf644aad157f41c4\transformed\jetified-camera-core-1.2.2\res
+com.pixielook.facefocus.app-drawerlayout-1.1.1-17 C:\Users\pc\.gradle\caches\transforms-3\acb93310fddccd383c579526aea6dc7a\transformed\drawerlayout-1.1.1\res
+com.pixielook.facefocus.app-jetified-startup-runtime-1.1.1-18 C:\Users\pc\.gradle\caches\transforms-3\ae5cffb9d30a2e394ede675df36b2642\transformed\jetified-startup-runtime-1.1.1\res
+com.pixielook.facefocus.app-lifecycle-viewmodel-2.5.1-19 C:\Users\pc\.gradle\caches\transforms-3\b03939f4246e2bcd725426a7c880dcbf\transformed\lifecycle-viewmodel-2.5.1\res
+com.pixielook.facefocus.app-fragment-1.3.6-20 C:\Users\pc\.gradle\caches\transforms-3\b4d6351b0ffb103a9b1cd1c2bcdce657\transformed\fragment-1.3.6\res
+com.pixielook.facefocus.app-coordinatorlayout-1.1.0-21 C:\Users\pc\.gradle\caches\transforms-3\c644e30b2e2c41e24dcfd3d40d996371\transformed\coordinatorlayout-1.1.0\res
+com.pixielook.facefocus.app-jetified-viewpager2-1.0.0-22 C:\Users\pc\.gradle\caches\transforms-3\d8cf3e7700c62293cd8bff1db0ea1203\transformed\jetified-viewpager2-1.0.0\res
+com.pixielook.facefocus.app-recyclerview-1.1.0-23 C:\Users\pc\.gradle\caches\transforms-3\d9880179adcb0a83e7e39cad97610f1e\transformed\recyclerview-1.1.0\res
+com.pixielook.facefocus.app-jetified-camera-camera2-1.2.2-24 C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\res
+com.pixielook.facefocus.app-jetified-camera-lifecycle-1.2.2-25 C:\Users\pc\.gradle\caches\transforms-3\eeb75f09c2a2c86baa1f1677d767e4a5\transformed\jetified-camera-lifecycle-1.2.2\res
+com.pixielook.facefocus.app-jetified-emoji2-views-helper-1.2.0-26 C:\Users\pc\.gradle\caches\transforms-3\f6795b0d6835212b597a04a913d30111\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.pixielook.facefocus.app-lifecycle-runtime-2.5.1-27 C:\Users\pc\.gradle\caches\transforms-3\fb6ad7aca95c576931c285d006f3af1a\transformed\lifecycle-runtime-2.5.1\res
+com.pixielook.facefocus.app-pngs-28 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\build\generated\res\pngs\debug
+com.pixielook.facefocus.app-resValues-29 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\build\generated\res\resValues\debug
+com.pixielook.facefocus.app-packageDebugResources-30 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.pixielook.facefocus.app-packageDebugResources-31 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.pixielook.facefocus.app-merged_res-32 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\build\intermediates\merged_res\debug
+com.pixielook.facefocus.app-debug-33 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\debug\res
+com.pixielook.facefocus.app-main-34 E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\res

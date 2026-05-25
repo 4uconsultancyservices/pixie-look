@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixie Look</string>
+    <string name="main_title">pixie LOOK</string>
+    <string name="status_initializing">Initializing AI FaceFocus...</string>
+    <string name="status_tracking">AI Tracking Active</string>
+    <string name="status_searching">Searching for Face...</string>
+    <string name="label_settings">Settings</string>
+    <string name="label_switch_camera">Switch Camera Source</string>
+    <string name="camera_source_internal">Internal Camera</string>
+    <string name="camera_source_external">External IP Camera</string>
+    <string name="status_using_internal">Using Internal Camera...</string>
+    <string name="status_using_external">Connecting to External Camera...</string>
+    <string name="dialog_camera_source_title">Select Camera Source</string>
+    <string name="label_ai_sensitivity">AI Tracking Sensitivity</string>
+    <string name="label_rtsp_url">External Camera (RTSP URL)</string>
+    <string name="hint_rtsp_url">rtsp://admin:password@192.168.1.10:554/live</string>
+    <string name="btn_save">Save &amp; Apply</string>
+    <string name="title_your_style">Your Style</string>
+    <string name="subtitle_style">For a personalized experience and results, tell us the hair styles you want</string>
+    <string name="style_feminine">Feminine</string>
+    <string name="style_masculine">Masculine</string>
+    <string name="style_non_binary">Non-binary</string>
+    <string name="label_next">Next</string>
+    <string name="title_hair_length">Your Hair Length</string>
+    <string name="subtitle_hair_length">Not all styles work for all hair types! Let us know what we\'re working with</string>
+    <string name="length_short">Chin to Shoulder Length</string>
+    <string name="length_mid">Collarbone to Mid-Back Length</string>
+    <string name="length_waist">Waist Length</string>
+    <string name="length_long">Knee to Ankle Length</string>
+
+    <string name="title_hair_type">Your Hair Type</string>
+    <string name="subtitle_hair_type">Not all hair is made the same! Help us cater to your natural weaves.</string>
+    <string name="type_straight">Straight</string>
+    <string name="type_wavy">Wavy</string>
+    <string name="type_curly">Curly</string>
+    <string name="type_kinky">Curly / Kinky</string>
+    <string name="title_your_age">Your Age</string>
+    <string name="subtitle_age">We\'d like to know our users better to serve them better.</string>
+    <string name="age_18_below">18 below</string>
+    <string name="age_18_25">18 to 25</string>
+    <string name="age_26_35">26 to 35</string>
+    <string name="age_36_45">36 to 45</string>
+    <string name="age_46_above">46 and above</string>
+</resources>

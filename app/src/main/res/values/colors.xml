@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="magical_purple">#6200EE</color>
+    <color name="magical_pink">#FF00FF</color>
+    <color name="magical_glow">#80FF00FF</color>
+    <color name="deep_space">#0B0E2D</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#B3FFFFFF</color>
+    <color name="translucent_card">#4D000000</color>
+</resources>

@@ -1,0 +1,154 @@
+[
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_hair_length.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\hair_length.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\layout_activity_hair_length.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\layout\\activity_hair_length.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_main_card_gradient_border.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\main_card_gradient_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_glowing_button_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\glowing_button_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\anim_slide_up.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\anim\\slide_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_hair_type.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\hair_type.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_ic_next_arrow.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\ic_next_arrow.xml"
+    },
+    {
+        "merged": "com.pixielook.facefocus.app-merged_res-32:/drawable_btn_age_4_bg.xml.flat",
+        "source": "com.pixielook.facefocus.app-main-34:/drawable/btn_age_4_bg.xml"
+    },
+    {
+        "merged": "com.pixielook.facefocus.app-merged_res-32:/layout_activity_age_selection.xml.flat",
+        "source": "com.pixielook.facefocus.app-main-34:/layout/activity_age_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_btn_length_1_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\btn_length_1_bg.xml"
+    },
+    {
+        "merged": "com.pixielook.facefocus.app-merged_res-32:/drawable_btn_age_5_bg.xml.flat",
+        "source": "com.pixielook.facefocus.app-main-34:/drawable/btn_age_5_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_masculine.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\masculine.png"
+    },
+    {
+        "merged": "com.pixielook.facefocus.app-merged_res-32:/drawable_btn_age_1_bg.xml.flat",
+        "source": "com.pixielook.facefocus.app-main-34:/drawable/btn_age_1_bg.xml"
+    },
+    {
+        "merged": "com.pixielook.facefocus.app-merged_res-32:/drawable_btn_age_3_bg.xml.flat",
+        "source": "com.pixielook.facefocus.app-main-34:/drawable/btn_age_3_bg.xml"
+    },
+    {
+        "merged": "com.pixielook.facefocus.app-merged_res-32:/drawable_btn_age_2_bg.xml.flat",
+        "source": "com.pixielook.facefocus.app-main-34:/drawable/btn_age_2_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_card_masculine_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\card_masculine_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_woman_frame_glow.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\woman_frame_glow.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\layout_dialog_settings.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\layout\\dialog_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_ic_camera_switch.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\ic_camera_switch.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_card_feminine_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\card_feminine_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_inner_glow_frame.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\inner_glow_frame.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_preview_frame.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\preview_frame.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_btn_length_3_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\btn_length_3_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\layout_activity_style_selection.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\layout\\activity_style_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_btn_length_4_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\btn_length_4_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_main_container_border.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\main_container_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_card_non_binary_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\card_non_binary_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_btn_length_2_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\btn_length_2_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_main_card_bg.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\main_card_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\layout_activity_hair_type.xml.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\layout\\activity_hair_type.xml"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_feminine.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\feminine.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_bg_splash.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\bg_splash.png"
+    },
+    {
+        "merged": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-merged_res-32:\\drawable_non_binary.png.flat",
+        "source": "C:\\Users\\pc\\.gradle\\daemon\\8.5\\com.pixielook.facefocus.app-main-34:\\drawable\\non_binary.png"
+    }
+]

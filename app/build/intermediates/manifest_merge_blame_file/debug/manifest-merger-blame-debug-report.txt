@@ -1,0 +1,162 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.pixielook.facefocus"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:4:5-67
+11-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:5:5-65
+12-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:5:22-62
+13
+14    <uses-feature
+14-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:6:5-85
+15        android:name="android.hardware.camera"
+15-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:6:19-57
+16        android:required="false" />
+16-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:6:58-82
+17
+18    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+18-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:7:5-76
+18-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:7:22-73
+19    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+19-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:8:5-79
+19-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:8:22-76
+20    <uses-permission android:name="android.permission.WAKE_LOCK" />
+20-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:9:5-68
+20-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:9:22-65
+21
+22    <permission
+22-->[androidx.core:core:1.9.0] C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.pixielook.facefocus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.9.0] C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.9.0] C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.pixielook.facefocus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.9.0] C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.9.0] C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:11:5-53:19
+29        android:allowBackup="false"
+29-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:12:9-36
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.9.0] C:\Users\pc\.gradle\caches\transforms-3\0b3d22ab099177b3472464321ad2c41c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+31        android:debuggable="true"
+32        android:extractNativeLibs="true"
+33        android:icon="@drawable/logo"
+33-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:14:9-38
+34        android:label="@string/app_name"
+34-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:13:9-41
+35        android:testOnly="true"
+36        android:theme="@style/Theme.FaceFocus" >
+36-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:15:9-47
+37        <activity
+37-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:17:9-26:20
+38            android:name="com.pixielook.facefocus.SplashActivity"
+38-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:18:13-66
+39            android:exported="true"
+39-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:21:13-36
+40            android:label="@string/app_name"
+40-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:19:13-45
+41            android:screenOrientation="landscape" >
+41-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:20:13-50
+42            <intent-filter>
+42-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:22:13-25:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:23:17-69
+43-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:23:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:24:17-77
+45-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:24:27-74
+46            </intent-filter>
+47        </activity>
+48        <activity
+48-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:28:9-31:40
+49            android:name="com.pixielook.facefocus.StyleSelectionActivity"
+49-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:29:13-74
+50            android:exported="false"
+50-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:31:13-37
+51            android:screenOrientation="landscape" />
+51-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:30:13-50
+52        <activity
+52-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:33:9-36:40
+53            android:name="com.pixielook.facefocus.HairLengthSelectionActivity"
+53-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:34:13-79
+54            android:exported="false"
+54-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:36:13-37
+55            android:screenOrientation="landscape" />
+55-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:35:13-50
+56        <activity
+56-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:38:9-41:40
+57            android:name="com.pixielook.facefocus.HairTypeSelectionActivity"
+57-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:39:13-77
+58            android:exported="false"
+58-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:41:13-37
+59            android:screenOrientation="landscape" />
+59-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:40:13-50
+60        <activity
+60-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:43:9-46:40
+61            android:name="com.pixielook.facefocus.AgeSelectionActivity"
+61-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:44:13-72
+62            android:exported="false"
+62-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:46:13-37
+63            android:screenOrientation="landscape" />
+63-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:45:13-50
+64        <activity
+64-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:48:9-51:40
+65            android:name="com.pixielook.facefocus.MainActivity"
+65-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:49:13-64
+66            android:exported="false"
+66-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:51:13-37
+67            android:screenOrientation="landscape" />
+67-->E:\Development\Freelancer\Projects\Colin\Pixielook Facefocus Integration\app\src\main\AndroidManifest.xml:50:13-50
+68
+69        <service
+69-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:24:9-33:19
+70            android:name="androidx.camera.core.impl.MetadataHolderService"
+70-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:25:13-75
+71            android:enabled="false"
+71-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:26:13-36
+72            android:exported="false" >
+72-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:30:13-32:89
+74                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+74-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:31:17-103
+75                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+75-->[androidx.camera:camera-camera2:1.2.2] C:\Users\pc\.gradle\caches\transforms-3\ebf96cd97dacad26a204badf55b7b0c4\transformed\jetified-camera-camera2-1.2.2\AndroidManifest.xml:32:17-86
+76        </service>
+77
+78        <provider
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+79            android:name="androidx.startup.InitializationProvider"
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+80            android:authorities="com.pixielook.facefocus.androidx-startup"
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+81            android:exported="false" >
+81-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+82            <meta-data
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+84                android:value="androidx.startup" />
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\pc\.gradle\caches\transforms-3\62b28d7eb847e7abf6aaaff8ea6ef2f1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\pc\.gradle\caches\transforms-3\8f0daf5ec35b9913989e33b1efc5d043\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+86                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+86-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\pc\.gradle\caches\transforms-3\8f0daf5ec35b9913989e33b1efc5d043\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+87                android:value="androidx.startup" />
+87-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\pc\.gradle\caches\transforms-3\8f0daf5ec35b9913989e33b1efc5d043\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+88        </provider>
+89    </application>
+90
+91</manifest>
